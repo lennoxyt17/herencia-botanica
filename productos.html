@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-dim": "#dcdad5", "tertiary-fixed": "#d9eaa3", "on-primary-fixed-variant": "#394b3d", "secondary-fixed-dim": "#ffb59e", "on-tertiary": "#ffffff", "on-secondary": "#ffffff", "primary-container": "#4a5d4e", "primary-fixed-dim": "#b7ccb9", "tertiary": "#394610", "on-primary-container": "#c0d5c2", "outline-variant": "#c3c8c1", "on-secondary-fixed-variant": "#733521", "on-secondary-container": "#783924", "on-primary": "#ffffff", "on-error": "#ffffff", "outline": "#737872", "inverse-primary": "#b7ccb9", "secondary-container": "#fea58a", "on-tertiary-fixed": "#161f00", "surface-container-highest": "#e5e2dd", "on-background": "#1c1c19", "error": "#ba1a1a", "surface-variant": "#e5e2dd", "primary-fixed": "#d3e8d5", "tertiary-container": "#505e26", "on-tertiary-container": "#c6d792", "inverse-on-surface": "#f3f0eb", "surface-container-low": "#f6f3ee", "on-surface": "#1c1c19", "error-container": "#ffdad6", "surface-bright": "#fcf9f4", "secondary": "#904b36", "primary": "#334537", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#3e4c16", "surface-container-high": "#ebe8e3", "surface": "#fcf9f4", "surface-tint": "#506354", "secondary-fixed": "#ffdbd0", "tertiary-fixed-dim": "#bdce89", "on-primary-fixed": "#0e1f13", "surface-container": "#f0ede8", "on-surface-variant": "#434843", "inverse-surface": "#31302d", "surface-container-lowest": "#ffffff", "background": "#fcf9f4", "on-secondary-fixed": "#3a0b00" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "container-max": "1280px", "gutter": "24px", "margin-mobile": "20px", "unit": "8px", "section-gap": "120px", "margin-desktop": "64px" }, "fontFamily": { "label-sm": ["Manrope", "sans-serif"], "body-lg": ["Manrope", "sans-serif"], "headline-md": ["EB Garamond", "serif"], "headline-lg": ["EB Garamond", "serif"], "display-lg": ["EB Garamond", "serif"], "display-lg-mobile": ["EB Garamond", "serif"], "body-md": ["Manrope", "sans-serif"] }, "fontSize": { "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }], "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }], "display-lg-mobile": ["40px", { "lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }] } } } }</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-20 max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-12"><a class="font-headline-lg text-headline-lg text-primary tracking-widest uppercase transition-opacity hover:opacity-80" data-path="productos" href="index.html">HERENCIA</a><nav class="hidden lg:flex items-center gap-8" data-active-classes="text-primary font-bold"><a aria-current="page" class="transition-colors tracking-widest uppercase text-primary font-bold" data-path="productos" href="productos.html">PRODUCTOS</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="nosotros" href="nosotros.html">NOSOTROS</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="comunidad" href="comunidad.html">COMUNIDAD</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors tracking-widest uppercase" data-path="contacto" href="contacto.html">CONTACTO</a></nav></div><div class="flex items-center gap-6"><button aria-label="Buscar" class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center p-1" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Bolsa de compra" class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center p-1 relative" type="button"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-secondary text-on-secondary font-label-sm text-[9px] flex items-center justify-center font-semibold">0</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<!-- BREADCRUMBS & MANIFIESTO BAR -->
+<section class="w-full bg-surface-container-low/60 py-4">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop flex flex-col md:flex-row md:items-center justify-between gap-3">
+<nav aria-label="Migas de pan" class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" data-path="inicio" href="index.html">Inicio</a>
+<span class="text-outline/40">/</span>
+<a class="hover:text-primary transition-colors" data-path="productos" href="productos.html">Colección Origen</a>
+<span class="text-outline/40">/</span>
+<span class="text-primary font-bold" id="breadcrumb-current">Ritual Hidratación y Nutrición</span>
+</nav>
+<div class="flex items-center gap-4 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Hecho en Perú</span>
+<span class="hidden sm:inline-block text-outline/40">•</span>
+<span class="hidden sm:inline-block">Cero Plástico</span>
+<span class="hidden sm:inline-block text-outline/40">•</span>
+<span class="hidden sm:inline-block">Botánica Ancestral</span>
+</div>
+</div>
+</section>
+<!-- SELECTOR SUPERIOR RÁPIDO DE RITUALES (7 RITUALES) -->
+<section class="w-full bg-surface py-6">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">spa</span>
+          Elige el ritual que tu piel necesita hoy
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden md:block">7 RITUALES BOTÁNICOS</span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none snap-x" id="ritual-tabs-container">
+<!-- Tab 1 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 bg-surface-container-high text-on-surface" data-ritual-id="1" onclick="cambiarRitual(1)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-80">1. Piel Normal</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Equilibrio</span>
+</button>
+<!-- Tab 2 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-surface-container-high text-on-surface" data-ritual-id="2" onclick="cambiarRitual(2)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">2. Piel Mixta</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Armonía</span>
+</button>
+<!-- Tab 3 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-primary text-on-primary active-tab" data-ritual-id="3" onclick="cambiarRitual(3)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">3. Piel Seca</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Hidratación</span>
+</button>
+<!-- Tab 4 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-surface-container-high text-on-surface" data-ritual-id="4" onclick="cambiarRitual(4)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">4. Piel Sensible</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Confort</span>
+</button>
+<!-- Tab 5 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-surface-container-high text-on-surface" data-ritual-id="5" onclick="cambiarRitual(5)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">5. Piel Grasa</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Purificación</span>
+</button>
+<!-- Tab 6 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-surface-container-high text-on-surface" data-ritual-id="6" onclick="cambiarRitual(6)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">6. Todo Tipo</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Renovación</span>
+</button>
+<!-- Tab 7 -->
+<button class="ritual-tab-btn flex-shrink-0 px-4 py-2.5 text-left transition-all duration-200 hover:bg-surface-container-highest bg-surface-container-high text-on-surface" data-ritual-id="7" onclick="cambiarRitual(7)" type="button">
+<span class="block font-label-sm text-[10px] uppercase tracking-wider opacity-70">7. Piel Debilitada</span>
+<span class="block font-body-md text-body-md font-medium leading-tight">Restauración</span>
+</button>
+</div>
+</div>
+</section>
+<!-- SECCIÓN PRINCIPAL SPLIT: FOTO EDITORIAL + FICHA DE RITUAL -->
+<section class="w-full bg-background pt-8 pb-20">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- COLUMNA IZQUIERDA: HERO VISUAL DEL PRODUCTO -->
+<div class="lg:col-span-6 flex flex-col gap-6 sticky top-28">
+<div class="relative w-full aspect-[4/3] bg-surface-container overflow-hidden shadow-sm">
+<!-- Badges botánicos flotantes -->
+<div class="absolute top-4 left-4 z-10 flex flex-col gap-2">
+<span class="bg-surface/90 backdrop-blur-md px-3 py-1 font-label-sm text-[11px] uppercase tracking-widest text-primary font-semibold shadow-sm">
+                100% Botánico
+              </span>
+<span class="bg-surface/90 backdrop-blur-md px-3 py-1 font-label-sm text-[11px] uppercase tracking-widest text-secondary font-semibold shadow-sm">
+                Biodiversidad Peruana
+              </span>
+</div>
+<div class="absolute top-4 right-4 z-10">
+<span class="bg-surface-container-low/95 px-3 py-1 font-label-sm text-[11px] uppercase tracking-widest text-on-surface-variant flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[15px]">eco</span>
+                Artesanal en Frío
+              </span>
+</div>
+<!-- Imagen principal animable con placeholder -->
+<img alt="Ritual Hidratación y Nutrición - Herencia Casa Botánica" class="w-full h-full object-cover rounded-xl transition-all duration-300 hover:scale-105" id="main-ritual-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDRuta_rRQ0NsDuodSiH4Ajnzb4g_fJ8LESSrLXNuaHDib85DwVy9zLZSTW-kNdKGhujzvqZgTA4G4rXix_2ETnLHWyKhwte9DZCiZ7PCJ6Tm4MwHdsewM6NfXb93oBwkCNogLmD8TBJUvaRgJcTokItPUx_lVmQ8efgAW21NtCFalRXdtVEbB6PlzI1EmG_KHO0sjfOwe-v_rT37-KqzhXT6o69JUuJI3e6XTb3_A83AeGZHxG_rRfEN0" style="opacity: 1;">
+<!-- Marca de agua editorial discreta -->
+<div class="absolute bottom-4 left-4 z-10 pointer-events-none">
+<span class="font-headline-md text-headline-md text-on-surface/30 tracking-widest uppercase">CASA BOTÁNICA</span>
+</div>
+</div>
+<!-- Galería de miniaturas de rituales para cambio rápido -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider">Alternar Ritual Botánico</span>
+<span class="font-label-sm text-[11px] text-primary font-semibold uppercase" id="thumbnail-label">3 de 7 • Hidratación y Nutrición</span>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<button class="thumb-btn aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer opacity-60" onclick="cambiarRitual(1)" title="Ritual 1: Equilibrio" type="button"><img alt="Ritual Equilibrio" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCxg_zegT8hBf7A7nmuE1qoTkQXKQhyeuyTetkQUuExVeV7y4piYZGvNbyTolcXME2Va0iNQgLIapWVIMOa1X5S1hAfnqqKI2VeG2E8Y2sElixyA0neM3jpAH7m8zwkpFxkSnhgFwQ2YWnxqi-_o8s1eIyxI29W4rMBAkUVzayYbJQvpIQR8SBMlTEGr5QR6qb42g2qRcrE9HB_hEJsE2cjRjbk5UgoX_zDF5ZAPytXEfTx_LwmF9xnaNpp"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer opacity-60" onclick="cambiarRitual(2)" title="Ritual 2: Armonía" type="button"><img alt="Ritual Armonía" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrClwbxRjdXeNjuiwoyzOcRT5fh-kpg9DzND8u_7wSWsopa5Ff-zz6Y7Wt0q5RsFFPMXCnNxXqtJox0icX9WL397kZ9zM1aByhoPNzLfLwx6nvVBqgCrlqJ8713xtiumqzykQIuhVxG_WCDZoH_iFfD7yR5U7oceAokiRlRnKuWzxt0C7lngc4LqVT_ViX4qmceThuk_4jDHx6b0fNlkgSOGElyzoTnrmKbAwWkKbRb74Qxf0k4ba8Ntl1be"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer ring-2 ring-primary" onclick="cambiarRitual(3)" title="Ritual 3: Hidratación" type="button"><img alt="Ritual Hidratación" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDRuta_rRQ0NsDuodSiH4Ajnzb4g_fJ8LESSrLXNuaHDib85DwVy9zLZSTW-kNdKGhujzvqZgTA4G4rXix_2ETnLHWyKhwte9DZCiZ7PCJ6Tm4MwHdsewM6NfXb93oBwkCNogLmD8TBJUvaRgJcTokItPUx_lVmQ8efgAW21NtCFalRXdtVEbB6PlzI1EmG_KHO0sjfOwe-v_rT37-KqzhXT6o69JUuJI3e6XTb3_A83AeGZHxG_rRfEN0"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer opacity-60" onclick="cambiarRitual(4)" title="Ritual 4: Confort" type="button"><img alt="Ritual Confort" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBoQU3w7rlPAF5pTnHN9yCFhQb7nbyKw2WHDL4R5BSkjbdsKH1_0aCEo3Mizz3bI3x3Hrkg_FM4Tm3wZac6ugxIbRlcjKWVMOGjeVocas8pW0I3iX9-z78GiSGpFnP7Wqj1qJ2xPoxKKrMKcw2LvNANKUvs-sGlvyg5tls-4SaEQRFx4kvuolgtIjSuzsG5GeIA805k5u0hq-sWkkENHxVYxxgBLIJXGJnqJQp3gUXWGZBZTmANjpmAaFZX"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all opacity-60 rounded cursor-pointer" onclick="cambiarRitual(5)" title="Ritual 5: Purificación" type="button"><img alt="Ritual Purificación" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDtl2KnbOBeNWngYfr3i_PteYmfL-ASMxxj6mlpI2MS8Dy5IFv9Loac_-Ka2NglDj1YLh2yr3M91JQbeKnFV88h-_4knqjoeYEM49FJ4OEDzBsGqxkOE5KK1hdDTpmupkRlk370qyChEvHZ4mMwK_gi5QNKuRdBT7qaNwi38oowSXobA0lQew0AmamQP9CIbgpYW8JQfVH8CgzQhs41hRuINqSR-epZ7G3XyPrTII0lFxtJnW0jGgpCTIJZ"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer opacity-60" onclick="cambiarRitual(6)" title="Ritual 6: Renovación" type="button"><img alt="Ritual Renovación" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDZVUJ9DS1H1fUDxj9oRU9FCuc0REJDgjkSVRHnSPGUb95Ep_nYAAHW-kATy34e15fDeALAPk41iho53lie4CtpBdTvJVZFn6MrMoRRQlp5KZxtgOVWTFIJ7IPCTX1PNcbIGZPd9wjoNe_7w3loQUVFzBG7qsc5mFYC2cQ_aDr3iL9JvgLPvtfcoS7z3ysrclQt6_3h82RptL6yds3zpjuPGMzjrdVqRSxxnu9X7oNRQuivkov7J8O3-by_"></button>
+<button class="thumb-btn hover:opacity-100 aspect-square overflow-hidden bg-surface-container focus:outline-none transition-all rounded cursor-pointer opacity-60" onclick="cambiarRitual(7)" title="Ritual 7: Restauración" type="button"><img alt="Ritual Restauración" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAgMv-7ggxAdT3FH0Shg_MALeEoPBDroSQQXRa4TkKHql8gofKC9WLskfil5itP-GVxqdmu7YIhAuke3CqF90gCSZe0n6G3eXNFFs0lxg5ZslhW5MDI5_N3T5QQ7-JRBiI4C20Yf9PCjQOf3PTFPF3L6N-prE_626yn3tIuIPhfXq9o3-Sr8LAkr1iXFypes0tozgTwP9VsQjnKvAXBBgITPd0DCIDZipdFkKMW9jPGZ8gJC1Aylf8F4LE"></button>
+</div>
+</div>
+<!-- Manifiesto de presencia botánica -->
+<div class="bg-surface-container-low p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[28px] shrink-0 mt-0.5">spa</span>
+<div>
+<p class="font-headline-md text-body-lg text-primary italic leading-snug mb-1">
+                "La belleza no es el objetivo. Es una consecuencia del bienestar, la coherencia y el cuidado consciente."
+              </p>
+<span class="font-label-sm text-[11px] tracking-widest text-on-surface-variant uppercase block">CASA BOTÁNICA HERENCIA • PERÚ</span>
+</div>
+</div>
+</div>
+<!-- COLUMNA DERECHA: INFORMACIÓN COMPLETA, COMPONENTES Y BOTÓN WHATSAPP -->
+<div class="lg:col-span-6 flex flex-col gap-8">
+<!-- Encabezado de producto -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between flex-wrap gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
+                Colección Origen • Ritual Botánico
+              </span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 font-semibold" id="skin-type-badge">Piel Seca</span>
+</div>
+<h1 class="font-display-lg text-[42px] lg:text-[54px] text-primary tracking-tight leading-none" id="ritual-title">Ritual Hidratación y Nutrición</h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant italic" id="ritual-subtitle">Inspirado en el Aguaje y el Cacao Silvestre</p>
+<div class="flex items-baseline gap-4 mt-2">
+<span class="font-headline-lg text-headline-lg text-primary font-medium">S/ 15.00 PEN</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Barra artesanal 110g</span>
+</div>
+</div>
+<!-- Descripción poética y botánica -->
+<div class="bg-surface-container p-6 flex flex-col gap-3">
+<p class="font-body-md text-body-md text-on-surface-relaxed" id="ritual-description">Un bálsamo denso y sedoso para la piel deshidratada o castigada por el clima seco. El fruto de aguaje aporta provitamina A en su más puro estado botánico concentrado.</p>
+<div class="pt-2">
+<span class="font-body-md text-body-md text-primary italic font-medium" id="ritual-quote">“Tu piel seca necesita nutrición, envolvencia y protección constante.”</span>
+</div>
+</div>
+<!-- BOTÓN DE ACCIÓN PRINCIPAL: COMPRAR POR WHATSAPP (DESTACADO) -->
+<div class="flex flex-col gap-3">
+<a class="w-full py-5 px-8 bg-primary hover:bg-[#1f2d22] text-on-primary flex items-center justify-center gap-3 transition-all duration-300 shadow-md group" href="https://wa.me/51974609945?text=Hola%20HERENCIA%20Casa%20Bot%C3%A1nica,%20deseo%20comprar%20este%20producto" id="whatsapp-btn" rel="noopener noreferrer" target="_blank">
+<!-- WhatsApp SVG Icon -->
+<svg class="w-6 h-6 fill-current text-[#4ade80] group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.971.53 1.77.813 2.796.814h.001c3.182 0 5.767-2.587 5.768-5.766 0-3.18-2.586-5.766-5.769-5.766zm3.435 8.163c-.144.405-.837.774-1.17.822-.311.045-.71.072-2.025-.472-1.682-.697-2.754-2.427-2.837-2.538-.083-.111-.676-.899-.676-1.716 0-.817.428-1.219.58-1.385.153-.166.333-.208.444-.208.111 0 .222.001.319.006.103.005.24-.039.375.285.144.346.491 1.196.533 1.282.042.086.07.187.014.3-.056.113-.084.183-.167.28-.083.097-.175.217-.25.291-.083.082-.17.172-.073.339.097.166.432.714.928 1.155.638.568 1.176.744 1.343.827.167.083.264.069.362-.042.097-.111.417-.486.528-.652.111-.167.222-.139.375-.083.153.056.972.458 1.139.541.167.083.278.125.319.194.042.07.042.404-.102.809z"></path>
+<path d="M12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.176L2 22l4.966-1.398A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.2c-1.666 0-3.21-.502-4.502-1.364l-.323-.214-2.955.83.844-2.88-.235-.339A8.172 8.172 0 013.8 12c0-4.521 3.679-8.2 8.2-8.2 4.521 0 8.2 3.679 8.2 8.2 0 4.521-3.679 8.2-8.2 8.2z"></path>
+</svg>
+<span class="font-label-sm text-body-md font-bold uppercase tracking-widest">
+                Comprar por WhatsApp
+              </span>
+</a>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider text-center">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+              Atención personalizada • Envíos a todo el Perú • Pago contraentrega / Yape / Plin / Tarjeta
+            </div>
+</div>
+<!-- COMPLEMENTOS BOTÁNICOS (CARDS DETALLADAS) -->
+<div class="flex flex-col gap-4 pt-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">psychiatry</span>
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">
+                Plantas Protagonistas y Complementos
+              </h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="botanical-cards-container">
+<!-- Activo 1 -->
+<div class="bg-surface-container-high p-5 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-semibold" id="active-name-1">Aguaje Amazónico</span>
+<span class="font-label-sm text-[10px] uppercase tracking-wider bg-surface px-2 py-0.5 text-on-surface-variant">Regenerante</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="active-desc-1">Rico en carotenoides que revitalizan los tejidos apagados devolviendo la luminosidad dorada natural.</p>
+</div>
+<!-- Activo 2 -->
+<div class="bg-surface-container-high p-5 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-semibold" id="active-name-2">Manteca de Cacao</span>
+<span class="font-label-sm text-[10px] uppercase tracking-wider bg-surface px-2 py-0.5 text-on-surface-variant">Omega 3, 6, 9</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="active-desc-2">Materia grasa nativa prensada en frío que previene la pérdida transepidérmica de agua.</p>
+</div>
+</div>
+</div>
+<!-- BENEFICIOS CLAVE COMPROBADOS -->
+<div class="flex flex-col gap-4">
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+              Beneficios Esenciales del Ritual
+            </h3>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface" id="benefits-list"><li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Nutre e hidrata intensamente desde la primera aplicación.</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Aporta confort, flexibilidad y suavidad aterciopelada a la piel.</span></li><li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Disminuye por completo la sensación molesta de descamación o tirantez.</span></li></ul>
+</div>
+<!-- FORMA DE HACER EL RITUAL (PASO A PASO) -->
+<div class="bg-surface-container-low p-6 flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<h3 class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">self_improvement</span>
+                Tu Ritual Diario • Pequeños gestos que transforman
+              </h3>
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">3 Pasos</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-headline-md text-headline-md text-secondary">01</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Activar</span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Humedecer la piel con agua templada y deslizar suavemente la barra hasta formar una crema botánica.
+                </p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-headline-md text-headline-md text-secondary">02</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Presencia</span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Masajear en movimientos circulares lentos respirando profundo las notas de la flora nativa.
+                </p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-headline-md text-headline-md text-secondary">03</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Gratitud</span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Enjuagar con agua pura. Reposar la barra sobre una jabonera seca y con drenaje.
+                </p>
+</div>
+</div>
+</div>
+<!-- FÓRMULAS CONSCIENTES & GARANTÍAS -->
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 py-4">
+<div class="flex items-center gap-3 p-3 bg-surface-container-high">
+<span class="material-symbols-outlined text-primary text-[22px]">nest_eco_leaf</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider text-on-surface font-semibold">Sin sulfatos ni parabenos</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-surface-container-high">
+<span class="material-symbols-outlined text-primary text-[22px]">cruelty_free</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider text-on-surface font-semibold">Libre de crueldad animal</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-surface-container-high col-span-2 sm:col-span-1">
+<span class="material-symbols-outlined text-primary text-[22px]">recycling</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider text-on-surface font-semibold">Empaque 100% compostable</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN EDITORIAL: CONOCE TU PIEL & CÓMO ELEGIR TU RITUAL -->
+<section class="w-full bg-surface-container-low py-20">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold block mb-2">GUÍA BOTÁNICA HERENCIA</span>
+<h2 class="font-display-lg text-display-lg text-primary tracking-tight mb-4">¿Cómo elegir tu Ritual?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Cada piel posee su propio lenguaje y ritmo estacional. Honra su naturaleza escuchando lo que pide en este instante.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 flex flex-col gap-4 shadow-sm">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">visibility</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-medium">1. Conoce tu piel</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Observa cómo se siente tu rostro durante las primeras horas de la mañana y tras la limpieza. La sensación de rigidez pide hidratación; el brillo excesivo busca regulación botánica con muña o copaiba.
+          </p>
+</div>
+<div class="bg-surface p-8 flex flex-col gap-4 shadow-sm">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">eco</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-medium">2. Sincroniza con el ciclo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            El clima, la altitud y tus niveles de estrés influyen en tu manto hidrolipídico. Puedes alternar tu ritual según la temporada del año o combinar un jabón purificante en la noche con uno de confort al despertar.
+          </p>
+</div>
+<div class="bg-surface p-8 flex flex-col gap-4 shadow-sm">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">self_improvement</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-medium">3. Disfruta el momento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Convierte un acto cotidiano de higiene en un instante meditativo de autocuidado. La espuma cremosa y los aceites esenciales nativos elevan tus sentidos antes de comenzar tu jornada.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECCIÓN INFERIOR: EXPLORA LOS 7 RITUALES DE LA COLECCIÓN ORIGEN -->
+<section class="w-full bg-background py-20">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold block mb-2">CATÁLOGO COMPLETO</span>
+<h2 class="font-display-lg text-[36px] lg:text-display-lg text-primary tracking-tight">Rituales de la Colección Origen</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Siete formulaciones artesanales saponificadas en frío con aceites nobles e ingredientes autóctonos de la costa, andes y amazonía.
+        </p>
+</div>
+<!-- GRID DE LOS 7 PRODUCTOS -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- CARD 1 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(1); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg"><img alt="Ritual Equilibrio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCxg_zegT8hBf7A7nmuE1qoTkQXKQhyeuyTetkQUuExVeV7y4piYZGvNbyTolcXME2Va0iNQgLIapWVIMOa1X5S1hAfnqqKI2VeG2E8Y2sElixyA0neM3jpAH7m8zwkpFxkSnhgFwQ2YWnxqi-_o8s1eIyxI29W4rMBAkUVzayYbJQvpIQR8SBMlTEGr5QR6qb42g2qRcrE9HB_hEJsE2cjRjbk5UgoX_zDF5ZAPytXEfTx_LwmF9xnaNpp"></div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">1. Piel Normal</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Equilibrio</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Llantén y Sacha Inchi</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 2 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(2); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg"><img alt="Ritual Armonía" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrClwbxRjdXeNjuiwoyzOcRT5fh-kpg9DzND8u_7wSWsopa5Ff-zz6Y7Wt0q5RsFFPMXCnNxXqtJox0icX9WL397kZ9zM1aByhoPNzLfLwx6nvVBqgCrlqJ8713xtiumqzykQIuhVxG_WCDZoH_iFfD7yR5U7oceAokiRlRnKuWzxt0C7lngc4LqVT_ViX4qmceThuk_4jDHx6b0fNlkgSOGElyzoTnrmKbAwWkKbRb74Qxf0k4ba8Ntl1be"></div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">2. Piel Mixta</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Armonía</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Castaña amazónica y Tara</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 3 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(3); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg"><img alt="Ritual Hidratación" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDRuta_rRQ0NsDuodSiH4Ajnzb4g_fJ8LESSrLXNuaHDib85DwVy9zLZSTW-kNdKGhujzvqZgTA4G4rXix_2ETnLHWyKhwte9DZCiZ7PCJ6Tm4MwHdsewM6NfXb93oBwkCNogLmD8TBJUvaRgJcTokItPUx_lVmQ8efgAW21NtCFalRXdtVEbB6PlzI1EmG_KHO0sjfOwe-v_rT37-KqzhXT6o69JUuJI3e6XTb3_A83AeGZHxG_rRfEN0"></div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">3. Piel Seca</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Hidratación</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Aguaje y Manteca de Cacao</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 4 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(4); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg">
+<img alt="Ritual Confort" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBoQU3w7rlPAF5pTnHN9yCFhQb7nbyKw2WHDL4R5BSkjbdsKH1_0aCEo3Mizz3bI3x3Hrkg_FM4Tm3wZac6ugxIbRlcjKWVMOGjeVocas8pW0I3iX9-z78GiSGpFnP7Wqj1qJ2xPoxKKrMKcw2LvNANKUvs-sGlvyg5tls-4SaEQRFx4kvuolgtIjSuzsG5GeIA805k5u0hq-sWkkENHxVYxxgBLIJXGJnqJQp3gUXWGZBZTmANjpmAaFZX">
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">4. Piel Sensible</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Confort</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Matico y Sacha Inchi</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 5 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(5); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg">
+<img alt="Ritual Purificación" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDtl2KnbOBeNWngYfr3i_PteYmfL-ASMxxj6mlpI2MS8Dy5IFv9Loac_-Ka2NglDj1YLh2yr3M91JQbeKnFV88h-_4knqjoeYEM49FJ4OEDzBsGqxkOE5KK1hdDTpmupkRlk370qyChEvHZ4mMwK_gi5QNKuRdBT7qaNwi38oowSXobA0lQew0AmamQP9CIbgpYW8JQfVH8CgzQhs41hRuINqSR-epZ7G3XyPrTII0lFxtJnW0jGgpCTIJZ">
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">5. Piel Grasa</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Purificación</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Copaiba andina y Muña</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 6 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(6); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg">
+<img alt="Ritual Renovación" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDZVUJ9DS1H1fUDxj9oRU9FCuc0REJDgjkSVRHnSPGUb95Ep_nYAAHW-kATy34e15fDeALAPk41iho53lie4CtpBdTvJVZFn6MrMoRRQlp5KZxtgOVWTFIJ7IPCTX1PNcbIGZPd9wjoNe_7w3loQUVFzBG7qsc5mFYC2cQ_aDr3iL9JvgLPvtfcoS7z3ysrclQt6_3h82RptL6yds3zpjuPGMzjrdVqRSxxnu9X7oNRQuivkov7J8O3-by_">
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">6. Todo Tipo de Piel</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Renovación</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Quinua andina y Carbón</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 7 -->
+<div class="group cursor-pointer bg-surface p-4 flex flex-col gap-4 hover:shadow-md transition-all duration-300" onclick="cambiarRitual(7); window.scrollTo({top: 100, behavior: 'smooth'});">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden rounded-lg">
+<img alt="Ritual Restauración" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAgMv-7ggxAdT3FH0Shg_MALeEoPBDroSQQXRa4TkKHql8gofKC9WLskfil5itP-GVxqdmu7YIhAuke3CqF90gCSZe0n6G3eXNFFs0lxg5ZslhW5MDI5_N3T5QQ7-JRBiI4C20Yf9PCjQOf3PTFPF3L6N-prE_626yn3tIuIPhfXq9o3-Sr8LAkr1iXFypes0tozgTwP9VsQjnKvAXBBgITPd0DCIDZipdFkKMW9jPGZ8gJC1Aylf8F4LE">
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary font-semibold">7. Piel Debilitada</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ritual Restauración</h3>
+<p class="font-body-md text-[13px] text-on-surface-variant">Sangre de Grado y Palta</p>
+<span class="font-headline-md text-body-lg text-primary font-medium mt-2">S/ 38.00</span>
+</div>
+</div>
+<!-- CARD 8: BOX DE CONSULTA BOTÁNICA DIRECTA -->
+<div class="bg-primary text-on-primary p-6 flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<span class="material-symbols-outlined text-[32px] text-secondary-fixed">support_agent</span>
+<h3 class="font-headline-md text-headline-md">¿Dudas con tu piel?</h3>
+<p class="font-body-md text-body-md opacity-90 leading-relaxed">
+              Escríbenos directamente y nuestras botánicas formularán una sugerencia personalizada según tu clima y tipo de piel.
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed hover:text-on-primary transition-colors mt-6 pt-4" href="https://wa.me/51974609945?text=Hola%20HERENCIA%20Casa%20Bot%C3%A1nica,%20deseo%20comprar%20este%20producto" rel="noopener noreferrer" target="_blank">
+<span>Consultar por WhatsApp</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SCRIPT CLIENT-SIDE PARA CAMBIO DINÁMICO DE RITUAL -->
+<script>
+    const ritualesData = {
+      1: {
+        nombre: "Ritual Equilibrio",
+        subtitulo: "Inspirado en el Llantén y el Sacha Inchi",
+        piel: "Piel Normal",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCxg_zegT8hBf7A7nmuE1qoTkQXKQhyeuyTetkQUuExVeV7y4piYZGvNbyTolcXME2Va0iNQgLIapWVIMOa1X5S1hAfnqqKI2VeG2E8Y2sElixyA0neM3jpAH7m8zwkpFxkSnhgFwQ2YWnxqi-_o8s1eIyxI29W4rMBAkUVzayYbJQvpIQR8SBMlTEGr5QR6qb42g2qRcrE9HB_hEJsE2cjRjbk5UgoX_zDF5ZAPytXEfTx_LwmF9xnaNpp',
+        desc: "Siete rituales inspirados en la biodiversidad peruana para acompañar a tu piel en cada momento de su equilibrio natural. Limpieza respetuosa que devuelve la lozanía sin despojarla de sus defensas biológicas.",
+        cita: "“Cuidar también es preservar lo que funciona bien.”",
+        activo1: "Llantén",
+        tipo1: "Regenerante",
+        desc1: "Calma, descongestiona y preserva la integridad de la barrera cutánea frente a agresores externos.",
+        activo2: "Sacha Inchi",
+        tipo2: "Omega 3, 6, 9",
+        desc2: "Superalimento amazónico que nutre y aporta elasticidad extrema sin dejar sensación pesada ni oclusiva.",
+        beneficios: [
+          "Limpieza suave y confortable que respeta el pH fisiológico.",
+          "Mantiene el equilibrio natural del manto lipídico sin tirantez.",
+          "Sensación prolongada de frescura botánica, suavidad y bienestar."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 1: Equilibrio (Llantén y Sacha Inchi) de la Colección Origen"
+      },
+      2: {
+        nombre: "Ritual Armonía",
+        subtitulo: "Inspirado en la Castaña y la Tara",
+        piel: "Piel Mixta",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrClwbxRjdXeNjuiwoyzOcRT5fh-kpg9DzND8u_7wSWsopa5Ff-zz6Y7Wt0q5RsFFPMXCnNxXqtJox0icX9WL397kZ9zM1aByhoPNzLfLwx6nvVBqgCrlqJ8713xtiumqzykQIuhVxG_WCDZoH_iFfD7yR5U7oceAokiRlRnKuWzxt0C7lngc4LqVT_ViX4qmceThuk_4jDHx6b0fNlkgSOGElyzoTnrmKbAwWkKbRb74Qxf0k4ba8Ntl1be',
+        desc: "Equilibrio justo entre nutrición y purificación. Formulado para calmar las zonas resecas mientras equilibra con delicadeza la zona T mediante taninos naturales de Tara silvestre.",
+        cita: "“Armonía es cuidar cada parte de ti con lo que realmente necesita.”",
+        activo1: "Castaña Amazónica",
+        tipo1: "Nutrición Ligera",
+        desc1: "Aporta selenio y ácidos grasos insaturados que suavizan y reparan sin obstruir los poros.",
+        activo2: "Tara Peruana",
+        tipo2: "Taninos Astringentes",
+        desc2: "Extracto andino tonificante que minimiza la apariencia de poros y regula el exceso de oleosidad.",
+        beneficios: [
+          "Limpieza equilibrada sin extremos, ni grasa ni tirantez.",
+          "Ayuda a una apariencia cutánea visiblemente más uniforme y tersa.",
+          "Respeta las diferentes necesidades de tu piel en un solo gesto."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 2: Armonía (Castaña y Tara) de la Colección Origen"
+      },
+      3: {
+        nombre: "Ritual Hidratación y Nutrición",
+        subtitulo: "Inspirado en el Aguaje y el Cacao Silvestre",
+        piel: "Piel Seca",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDRuta_rRQ0NsDuodSiH4Ajnzb4g_fJ8LESSrLXNuaHDib85DwVy9zLZSTW-kNdKGhujzvqZgTA4G4rXix_2ETnLHWyKhwte9DZCiZ7PCJ6Tm4MwHdsewM6NfXb93oBwkCNogLmD8TBJUvaRgJcTokItPUx_lVmQ8efgAW21NtCFalRXdtVEbB6PlzI1EmG_KHO0sjfOwe-v_rT37-KqzhXT6o69JUuJI3e6XTb3_A83AeGZHxG_rRfEN0',
+        desc: "Un bálsamo denso y sedoso para la piel deshidratada o castigada por el clima seco. El fruto de aguaje aporta provitamina A en su más puro estado botánico concentrado.",
+        cita: "“Tu piel seca necesita nutrición, envolvencia y protección constante.”",
+        activo1: "Aguaje Amazónico",
+        tipo1: "Provitamina A",
+        desc1: "Rico en carotenoides que revitalizan los tejidos apagados devolviendo la luminosidad dorada natural.",
+        activo2: "Manteca de Cacao",
+        tipo2: "Barrera Lipídica",
+        desc2: "Materia grasa nativa prensada en frío que previene la pérdida transepidérmica de agua.",
+        beneficios: [
+          "Nutre e hidrata intensamente desde la primera aplicación.",
+          "Aporta confort, flexibilidad y suavidad aterciopelada a la piel.",
+          "Disminuye por completo la sensación molesta de descamación o tirantez."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 3: Hidratación y Nutrición (Aguaje y Cacao) de la Colección Origen"
+      },
+      4: {
+        nombre: "Ritual Confort",
+        subtitulo: "Inspirado en el Matico y el Sacha Inchi",
+        piel: "Piel Sensible",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBoQU3w7rlPAF5pTnHN9yCFhQb7nbyKw2WHDL4R5BSkjbdsKH1_0aCEo3Mizz3bI3x3Hrkg_FM4Tm3wZac6ugxIbRlcjKWVMOGjeVocas8pW0I3iX9-z78GiSGpFnP7Wqj1qJ2xPoxKKrMKcw2LvNANKUvs-sGlvyg5tls-4SaEQRFx4kvuolgtIjSuzsG5GeIA805k5u0hq-sWkkENHxVYxxgBLIJXGJnqJQp3gUXWGZBZTmANjpmAaFZX',
+        desc: "Dedicado a pieles reactivas, enrojecidas o propensas a alergias. El Matico, planta medicinal ancestral del Perú, calma el ardor y reconforta instantáneamente.",
+        cita: "“Menos es más cuando tu piel pide cuidado, silencio y respeto.”",
+        activo1: "Matico Ancestral",
+        tipo1: "Calmante & Reparador",
+        desc1: "Reconocido por la farmacopea tradicional por sus propiedades balsámicas para pieles hiperreactivas.",
+        activo2: "Sacha Inchi Virgen",
+        tipo2: "Antiinflamatorio",
+        desc2: "Refuerza la permeabilidad celular y mitiga el enrojecimiento dérmico causado por cambios térmicos.",
+        beneficios: [
+          "Limpieza suave, respetuosa y completamente hipoalergénica.",
+          "Aporta confort inmediato y disminuye rojeces difusas.",
+          "Reduce la sensación de picor o irritación con su espuma sedosa."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 4: Confort (Matico y Sacha Inchi) de la Colección Origen"
+      },
+      5: {
+        nombre: "Ritual Purificación",
+        subtitulo: "Inspirado en la Copaiba y la Muña Andina",
+        piel: "Piel Grasa",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDtl2KnbOBeNWngYfr3i_PteYmfL-ASMxxj6mlpI2MS8Dy5IFv9Loac_-Ka2NglDj1YLh2yr3M91JQbeKnFV88h-_4knqjoeYEM49FJ4OEDzBsGqxkOE5KK1hdDTpmupkRlk370qyChEvHZ4mMwK_gi5QNKuRdBT7qaNwi38oowSXobA0lQew0AmamQP9CIbgpYW8JQfVH8CgzQhs41hRuINqSR-epZ7G3XyPrTII0lFxtJnW0jGgpCTIJZ',
+        desc: "Purificación profunda y balsámica sin efecto rebote. La resina milenaria de Copaiba actúa junto al frescor descongestionante de la Muña para limpiar a fondo los poros.",
+        cita: "“Purificar no es despojar, es devolver el equilibrio natural.”",
+        activo1: "Bálsamo de Copaiba",
+        tipo1: "Regulador Sebáceo",
+        desc1: "Resina pura con poderosas cualidades antisépticas que combate imperfecciones sin secar la piel.",
+        activo2: "Muña Serrana",
+        tipo2: "Tonificante & Frescor",
+        desc2: "Hierba aromática de altura que vigoriza los tejidos y proporciona una sensación prolongada de limpieza pura.",
+        beneficios: [
+          "Limpieza profunda y descongestionante de alta tolerancia.",
+          "Ayuda a controlar de forma natural el exceso de grasa y brillo.",
+          "Deja la piel limpia, fresca y oxigenada sin resecar."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 5: Purificación (Copaiba y Muña) de la Colección Origen"
+      },
+      6: {
+        nombre: "Ritual Renovación",
+        subtitulo: "Inspirado en la Quinua y el Carbón Activado",
+        piel: "Todo Tipo de Piel (Exfoliante)",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDZVUJ9DS1H1fUDxj9oRU9FCuc0REJDgjkSVRHnSPGUb95Ep_nYAAHW-kATy34e15fDeALAPk41iho53lie4CtpBdTvJVZFn6MrMoRRQlp5KZxtgOVWTFIJ7IPCTX1PNcbIGZPd9wjoNe_7w3loQUVFzBG7qsc5mFYC2cQ_aDr3iL9JvgLPvtfcoS7z3ysrclQt6_3h82RptL6yds3zpjuPGMzjrdVqRSxxnu9X7oNRQuivkov7J8O3-by_',
+        desc: "Exfoliación botánica consciente de uso semanal. Los microgranos de quinua peruana micronizada barren las impurezas mientras el carbón activado vegetal absorbe toxinas.",
+        cita: "“Soltar lo que ya cumplió su ciclo para abrir espacio a lo nuevo.”",
+        activo1: "Quinua Micronizada",
+        tipo1: "Microexfoliación",
+        desc1: "Granos andinos suaves que renuevan la superficie cutánea sin rayar ni agredir la epidermis.",
+        activo2: "Carbón Vegetal",
+        tipo2: "Detox Profundo",
+        desc2: "Estructura microporosa que atrae impurezas microscópicas, polución y células queratinizadas.",
+        beneficios: [
+          "Exfoliación suave, natural y biodegradable para cuerpo y rostro.",
+          "Elimina células muertas devolviendo la textura lisa y luminosa.",
+          "Prepara la piel para absorber al máximo los elixires botánicos."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 6: Renovación (Quinua y Carbón) de la Colección Origen"
+      },
+      7: {
+        nombre: "Ritual Restauración",
+        subtitulo: "Inspirado en la Sangre de Grado y la Palta",
+        piel: "Piel que necesita Protección",
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAgMv-7ggxAdT3FH0Shg_MALeEoPBDroSQQXRa4TkKHql8gofKC9WLskfil5itP-GVxqdmu7YIhAuke3CqF90gCSZe0n6G3eXNFFs0lxg5ZslhW5MDI5_N3T5QQ7-JRBiI4C20Yf9PCjQOf3PTFPF3L6N-prE_626yn3tIuIPhfXq9o3-Sr8LAkr1iXFypes0tozgTwP9VsQjnKvAXBBgITPd0DCIDZipdFkKMW9jPGZ8gJC1Aylf8F4LE',
+        desc: "Tratamiento reparador de choque para pieles maduras, fatigadas o con cicatrices. La savia roja amazónica (Sangre de Grado) forma una película protectora rica en taspina.",
+        cita: "“Restaurar es crear las condiciones para que tu piel vuelva a sentirse bien.”",
+        activo1: "Sangre de Grado",
+        tipo1: "Cicatrizante Botánico",
+        desc1: "Savia del árbol Croton lechleri que promueve la regeneración celular y protege contra el estrés oxidativo.",
+        activo2: "Aceite de Palta",
+        tipo2: "Lípidos Esenciales",
+        desc2: "Rico en lecitina y fitoesteroles que devuelven la turgencia y elasticidad a la piel madura o debilitada.",
+        beneficios: [
+          "Aporta un escudo protector biológico y confort envolvente.",
+          "Nutre intensamente y suaviza arrugas o zonas rugosas.",
+          "Ideal para piel fatigada, expuesta al sol o con secuelas cutáneas."
+        ],
+        whatsappMsg: "Hola Herencia, deseo ordenar el Ritual 7: Restauración (Sangre de Grado y Palta) de la Colección Origen"
+      }
+    };
+
+    function cambiarRitual(id) {
+      const data = ritualesData[id];
+      if (!data) return;
+
+      // Actualizar imagen principal directamente sin que desaparezca
+      const mainImg = document.getElementById('main-ritual-img');
+      if (mainImg) {
+        mainImg.src = data.img;
+        mainImg.alt = data.nombre + " - Herencia Casa Botánica";
+        mainImg.style.opacity = '1';
+      }
+
+      // Actualizar textos
+      const rTitle = document.getElementById('ritual-title');
+      if (rTitle) rTitle.textContent = data.nombre;
+      
+      const rSub = document.getElementById('ritual-subtitle');
+      if (rSub) rSub.textContent = data.subtitulo;
+
+      const sBadge = document.getElementById('skin-type-badge');
+      if (sBadge) sBadge.textContent = data.piel;
+
+      const bCurrent = document.getElementById('breadcrumb-current');
+      if (bCurrent) bCurrent.textContent = data.nombre;
+
+      const rDesc = document.getElementById('ritual-description');
+      if (rDesc) rDesc.textContent = data.desc;
+
+      const rQuote = document.getElementById('ritual-quote');
+      if (rQuote) rQuote.textContent = data.cita;
+
+      const tLabel = document.getElementById('thumbnail-label');
+      if (tLabel) tLabel.textContent = id + " de 7 • " + data.nombre.replace("Ritual ", "");
+
+      // Actualizar activos botánicos
+      const an1 = document.getElementById('active-name-1');
+      if (an1) an1.textContent = data.activo1;
+      const ad1 = document.getElementById('active-desc-1');
+      if (ad1) ad1.textContent = data.desc1;
+      const an2 = document.getElementById('active-name-2');
+      if (an2) an2.textContent = data.activo2;
+      const ad2 = document.getElementById('active-desc-2');
+      if (ad2) ad2.textContent = data.desc2;
+
+      // Actualizar beneficios
+      const listContainer = document.getElementById('benefits-list');
+      if (listContainer) {
+        listContainer.innerHTML = '';
+        data.beneficios.forEach(b => {
+          const li = document.createElement('li');
+          li.className = 'flex items-start gap-3';
+          li.innerHTML = '<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">check_circle</span><span>' + b + '</span>';
+          listContainer.appendChild(li);
+        });
+      }
+
+      // Actualizar enlace WhatsApp
+      const whatsappBtn = document.getElementById('whatsapp-btn');
+      if (whatsappBtn) {
+        whatsappBtn.href = "https://wa.me/51999999999?text=" + encodeURIComponent(data.whatsappMsg);
+      }
+
+      // Actualizar estados visuales de Tabs
+      const tabs = document.querySelectorAll('.ritual-tab-btn');
+      tabs.forEach((tab, index) => {
+        const tabId = index + 1;
+        if (tabId === id) {
+          tab.classList.remove('bg-surface-container-high', 'text-on-surface');
+          tab.classList.add('bg-primary', 'text-on-primary', 'active-tab');
+        } else {
+          tab.classList.remove('bg-primary', 'text-on-primary', 'active-tab');
+          tab.classList.add('bg-surface-container-high', 'text-on-surface');
+        }
+      });
+
+      // Actualizar thumbnails
+      const thumbs = document.querySelectorAll('.thumb-btn');
+      thumbs.forEach((th, index) => {
+        if (index + 1 === id) {
+          th.classList.add('ring-2', 'ring-primary');
+          th.classList.remove('opacity-60');
+        } else {
+          th.classList.remove('ring-2', 'ring-primary');
+          th.classList.add('opacity-60');
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low"><div class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop pt-16 pb-12"><div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16"><div class="md:col-span-1"><span class="font-headline-md text-headline-md text-primary tracking-widest block mb-4 uppercase">HERENCIA</span><p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Botánica pura y alquimia ancestral formulada con respeto por el tiempo, la piel y el entorno natural.</p></div><div><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block mb-4">Filosofía</span><ul class="space-y-3 font-body-md text-body-md text-on-surface-variant"><li>Sostenibilidad Regenerativa</li><li>Ingredientes Silvestres</li><li>Formulaciones Limpias</li><li>Artesanía y Silencio</li></ul></div><div><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block mb-4">Explorar</span><ul class="space-y-3 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-on-surface transition-colors" data-path="productos" href="productos.html">Colección Botánica</a></li><li><a class="hover:text-on-surface transition-colors" data-path="nosotros" href="nosotros.html">Origen y Manifiesto</a></li><li><a class="hover:text-on-surface transition-colors" data-path="comunidad" href="comunidad.html">Círculo Herencia</a></li><li><a class="hover:text-on-surface transition-colors" data-path="contacto" href="contacto.html">Consultas Privadas</a></li></ul></div><div><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest block mb-4">Boletín Botánico</span><p class="font-body-md text-body-md text-on-surface-variant mb-4">Suscríbase para recibir reflexiones estacionales y lanzamientos limitados.</p><form class="flex flex-col gap-3"><div class="relative"><input class="w-full bg-transparent border-b border-outline-variant py-2 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary transition-colors" placeholder="Su correo electrónico" type="email"></div><button class="self-start font-label-sm text-label-sm bg-primary text-on-primary px-6 py-3 uppercase tracking-widest transition-colors hover:bg-secondary hover:text-on-secondary" type="button">Suscribirse</button></form></div></div><div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 font-body-md text-body-md text-on-surface-variant"><p class="font-label-sm text-label-sm">© 2024 HERENCIA BOTÁNICA. TODOS LOS DERECHOS RESERVADOS.</p><div class="flex items-center gap-6 font-label-sm text-label-sm"><a class="hover:text-on-surface transition-colors uppercase tracking-wider" data-path="politica-de-privacidad" href="#">Privacidad</a><a class="hover:text-on-surface transition-colors uppercase tracking-wider" data-path="terminos-del-servicio" href="#">Términos</a><a class="hover:text-on-surface transition-colors uppercase tracking-wider" data-path="envios-y-devoluciones" href="#">Envíos y Devoluciones</a></div></div></div></footer>
+
+
+
+
+</body></html>

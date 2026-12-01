@@ -1,0 +1,299 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Herencia - Comunidad</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#f0ede8",
+                      "surface-dim": "#dcdad5",
+                      "primary-fixed-dim": "#b7ccb9",
+                      "on-secondary-fixed-variant": "#733521",
+                      "outline-variant": "#c3c8c1",
+                      "background": "#fcf9f4",
+                      "on-tertiary-container": "#c6d792",
+                      "on-primary-fixed-variant": "#394b3d",
+                      "tertiary": "#394610",
+                      "inverse-on-surface": "#f3f0eb",
+                      "tertiary-fixed-dim": "#bdce89",
+                      "on-tertiary-fixed": "#161f00",
+                      "surface": "#fcf9f4",
+                      "on-secondary-fixed": "#3a0b00",
+                      "surface-container-highest": "#e5e2dd",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#b7ccb9",
+                      "primary": "#334537",
+                      "secondary": "#904b36",
+                      "secondary-fixed": "#ffdbd0",
+                      "on-primary-fixed": "#0e1f13",
+                      "surface-container-low": "#f6f3ee",
+                      "secondary-container": "#fea58a",
+                      "tertiary-container": "#505e26",
+                      "primary-fixed": "#d3e8d5",
+                      "outline": "#737872",
+                      "on-primary": "#ffffff",
+                      "on-background": "#1c1c19",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-container": "#783924",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#434843",
+                      "primary-container": "#4a5d4e",
+                      "on-surface": "#1c1c19",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#d9eaa3",
+                      "surface-tint": "#506354",
+                      "surface-variant": "#e5e2dd",
+                      "surface-container-high": "#ebe8e3",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-bright": "#fcf9f4",
+                      "on-primary-container": "#c0d5c2",
+                      "on-tertiary-fixed-variant": "#3e4c16",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#ffb59e",
+                      "inverse-surface": "#31302d",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "manrope"
+                      ],
+                      "headline-lg": [
+                              "ebGaramond"
+                      ],
+                      "headline-md": [
+                              "ebGaramond"
+                      ],
+                      "body-lg": [
+                              "manrope"
+                      ],
+                      "display-lg": [
+                              "ebGaramond"
+                      ],
+                      "display-lg-mobile": [
+                              "ebGaramond"
+                      ],
+                      "body-md": [
+                              "manrope"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .ghost-border {
+            border: 1px solid rgba(74, 93, 78, 0.15);
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background w-full top-0 sticky z-50 border-b border-primary/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="hidden md:flex gap-8">
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-all duration-300 cursor-pointer transition-opacity duration-200 active:opacity-70" href="productos.html">PRODUCTOS</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-all duration-300 cursor-pointer transition-opacity duration-200 active:opacity-70" href="nosotros.html">NOSOTROS</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-primary border-b border-primary pb-1 hover:text-secondary transition-all duration-300 cursor-pointer transition-opacity duration-200 active:opacity-70" href="comunidad.html">COMUNIDAD</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-all duration-300 cursor-pointer transition-opacity duration-200 active:opacity-70" href="contacto.html">CONTACTO</a>
+</div>
+<a class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed-dim tracking-tighter cursor-pointer" href="index.html">HERENCIA</a>
+<div class="flex items-center gap-4">
+<button class="text-primary hover:text-secondary transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<!-- Mobile menu toggle placeholder -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 flex flex-col gap-section-gap">
+<!-- Hero Header -->
+<section class="text-center max-w-2xl mx-auto space-y-6">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">El Ritmo de la Naturaleza</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Conectando la sabiduría ancestral con la vida moderna. Un espacio para compartir, aprender y crecer en armonía con nuestro entorno botánico.</p>
+</section>
+<!-- Bento Grid: Stories & Tips -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Story -->
+<article class="md:col-span-8 group cursor-pointer">
+<div class="relative w-full h-[500px] mb-6 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene, high-resolution editorial photograph of a woman with natural, glowing skin gently applying a botanical serum in a softly lit, minimalist room with linen curtains. The light is soft and diffused, creating a calm, luxurious atmosphere consistent with the Herencia brand identity. Dominant colors are soft cream, muted sage green, and warm sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU85Ih4pXj9_0qzC_fzIE08B75LkIQATsPXBVEB9JM-pXnnkZYmxv6cSFtc_Hv-Ajk97d7CbTOu423HTvtzjGgB4--y18mZDhX-XccuvykSoMG4n1p6c8t78nkA_pZK5lLiTtw4ZkIqcGbE9d5aMsxri2ir_JMXrK5Ct4fJMFaGN7VHj0K1ex_OlVXYzXr8VxYZMiKUmoJU7neCH7i1PjFMcpBcY_A0Mtk1bNUKxM_Stp1X1vkXRMNhw">
+</div>
+<div class="space-y-4">
+<span class="inline-block bg-tertiary-fixed px-3 py-1 font-label-sm text-label-sm text-on-tertiary-fixed-variant uppercase tracking-widest rounded-none">HISTORIA DESTACADA</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">El Arte del Cuidado Consciente</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+<a class="inline-block font-label-sm text-label-sm text-primary uppercase tracking-widest border-b border-primary hover:text-secondary hover:border-secondary transition-colors pb-1 mt-2" href="#">LEER MÁS</a>
+</div>
+</article>
+<!-- Secondary Stack -->
+<div class="md:col-span-4 flex flex-col gap-12">
+<!-- Botanical Tip -->
+<article class="group cursor-pointer">
+<div class="relative w-full h-64 mb-4 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, high-end editorial shot of fresh rosemary and lavender sprigs resting on a textured, unbleached linen cloth. The composition is minimalist and organic, illuminated by soft natural window light. The color palette emphasizes sage greens, soft purples, and warm cream tones, reflecting sophisticated wellness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUH-EeEHdsuXLk0Y9rRs5R5VefJWk8xPS9n3wSb_ko6PMflaC1e3t_VMr482ttZGaEBEPzdB8qhKXFlIjSUEpVqyUuyWkeuSrZIWOb2aFLzygpR8FUckHdImw8w74IbD2UrwDYL8OhuyP52W7hyAsRyTdyUON62B1K117NzQdksrtbhtS2XqEyyglcX2B6PJFqzdjOAF9ukNUzPvwJRw91FCFsZUCWK76sFTAIC3suPcWIRNLiRvbh8w">
+</div>
+<div class="space-y-2">
+<span class="inline-block font-label-sm text-label-sm text-secondary uppercase tracking-widest">CONSEJO BOTÁNICO</span>
+<h3 class="font-headline-md text-headline-md text-primary">Infusiones de Romero</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+</div>
+</article>
+<!-- Another Tip -->
+<article class="group cursor-pointer">
+<div class="relative w-full h-64 mb-4 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate, glass apothecary bottle filled with golden oil, standing on a smooth, pale stone surface next to dried chamomile flowers. The lighting is cinematic yet soft, casting long, elegant shadows. The aesthetic is pure, minimalist, and deeply connected to traditional botanical remedies in a modern setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD47wsljRmcOesIzmFlbvrQuRuVcHkaen8JlNRPDZ5p3oW2WUHjbiNfIwfDgF2J556NsqJGJxhRhrKRBtqOFdLmkpj0uiABPb6zXeXp8n9EVCyFAIjAXWhpFtT9IuA71CvVoT-fAZCLm_cY28sGFJsoAv-aqnrnFZ6fjBnGA91BmtmCO1X8V4akbRn9Ug1LrHF5M6-9X6HB34RsTA-JDR8SwjWitB4h2NYNHhd-bsoqjkDPXpHHBjP6Mw">
+</div>
+<div class="space-y-2">
+<span class="inline-block font-label-sm text-label-sm text-secondary uppercase tracking-widest">INGREDIENTES</span>
+<h3 class="font-headline-md text-headline-md text-primary">El Poder de la Manzanilla</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+</div>
+</article>
+</div>
+</section>
+<!-- Social Feed Section -->
+<section class="bg-surface-container p-8 md:p-16 rounded-none ghost-border">
+<div class="text-center mb-12 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-primary">Nuestra Comunidad en Foco</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg mx-auto">Comparte tus momentos de quietud con nosotros usando #HerenciaBotanica</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-unit">
+<div class="aspect-square relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An Instagram-style square photo of a neatly organized minimal bathroom shelf featuring frosted glass skincare jars alongside a small potted succulent. Warm morning light creates a peaceful, structured aesthetic. Dominant colors are muted greens and soft creams." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7pO7qj7KNZddbHxyEtkAWGkgiV1fkLzJgIzjKw1sXKcasyjjlYZ0Dy6Fd4ixnJqW_SfqtLtt48Y9XYmXxqlyE9TyxC9WxY1SP_cmI41yo_QVRRMWbMNO_oE6TCi_mk4YB8HyF8zENks_DL8GFYz7zkzfufQuWly8NC3NptPjshf3Z6lrgdMTeBvfvmjeLWjlT1RpiKsSptTKxpxgEUfRQ1Jr-qzSdA6Yn9hRr3-ao0YyPLigz6e3Ibg">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite" data-weight="fill">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A top-down view of two hands gently holding a small ceramic bowl filled with raw, earthy clay mask powder. The background is a clean, textured white surface. The mood is tactile, grounded, and organic, emphasizing raw botanical ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBLI6jtELsfYRSiRGsmO0NrJPEaSXXwoJ7DNn6o1O5Z-6Q6AlPyYt14JviFcwH9P9wf26AjIWzYNFjpDTb3XadfAPCPXf19nrrT-VpHgeqCMvu-ItgMVsMG3Eq9PVOTYW2EvyzoWnA3VlE_VbmUN2R43B99TuPpMvcrcoxRmGph8uJ3jzny9CzcmUlvh2TbrZIQRIWwYL5Ov0jcGIQ3y0yd1G128a4oNFtspo00PR4BxaIu4KO0QYQxQ">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite" data-weight="fill">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A minimalist still life of a single, perfect green leaf resting on a pale, smooth river stone, set against a cream background. The image evokes sophisticated stillness and purity, perfectly aligning with a luxury botanical brand's visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUk2etusBFx6nkx54DARUSwnAPihITHNlmTGOWBaxjHGuCC5jlvzAyLuAWbr_nmeZUM_Fe5-zOQ0yjvekNoEwq-mZs5jW-WIcLrSS4n2ccwu4uxdFCudXwlR30-tVbdiLr-cCEiUEE8kWwMKiA2sP96Q5hWz-8lFmd_Pvoj5JbbTGCpQ72WJPt3T4RrvFnsHUWMJoYHkZxztxl9ywyLWaRLvlptFwZ31yJI4QFDKt0mloWqdQy7nM_cg">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite" data-weight="fill">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A portrait of a serene person with closed eyes, bathed in dappled sunlight filtering through tree leaves. The skin is radiant and dewy. The overall tone is calm, introspective, and intimately connected to nature's rhythms." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASqnNn_CRg5Kc86JQ8akVLQVn0ngNPNOu6kyHZDV2aKdkiG1UF42OtlO9IA95NMPeQjMiyDnK8rNN0lFv4owalz2ssR_cCblq2RJMi6pqt5Y5MXIH38lv1UqdOYOj7UK3urbc15WttGwyKqIPfz-qEyD1hI9VmO5nZWMoOOumJZ3CADWTPgreaMeGWioQnZe69A6ZGjnjb8UR7NpvqiaMkZHRE0T2fth7MjvJE5ewsQ3-8MR5mbRTwqQ">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="favorite" data-weight="fill">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Signup -->
+<section class="max-w-xl mx-auto text-center space-y-8 my-section-gap">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="eco">eco</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Únete a Nuestro Diario Botánico</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Recibe reflexiones mensuales sobre el cuidado consciente, novedades de productos y exclusivas para la comunidad.</p>
+</div>
+<form class="flex flex-col sm:flex-row gap-4 w-full">
+<div class="relative flex-grow">
+<label class="sr-only" for="email">Tu correo electrónico</label>
+<input class="w-full bg-transparent border-0 border-b border-primary/20 focus:border-primary focus:ring-0 px-0 py-3 font-label-sm text-label-sm tracking-widest text-on-background placeholder-on-surface-variant/50 transition-colors" id="email" placeholder="TU CORREO ELECTRÓNICO" type="email">
+</div>
+<button class="bg-primary-container text-white font-label-sm text-label-sm uppercase tracking-widest px-8 py-3 hover:bg-secondary hover:text-white transition-colors duration-300" type="button">SUSCRIBIRSE</button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full mt-section-gap bg-surface-container flat no shadows transition-all duration-300 flex flex-col items-center gap-8 py-16 px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-md text-headline-md text-primary">HERENCIA</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface-variant hover:underline decoration-secondary underline-offset-4" href="#">PRIVACIDAD</a>
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface-variant hover:underline decoration-secondary underline-offset-4" href="#">TERMINOS</a>
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface-variant hover:underline decoration-secondary underline-offset-4" href="#">ENVIO</a>
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface-variant hover:underline decoration-secondary underline-offset-4" href="#">INSTITUCIONAL</a>
+</div>
+<p class="font-label-sm text-label-sm tracking-widest text-primary dark:text-on-primary-fixed-variant opacity-60">© 2026 HERENCIA BOTANICALS. CULTIVATED WITH INTENTION.</p>
+</footer>
+
+
+
+
+</body></html>
